@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Music</title>
+    <link rel="stylesheet" href="song.css">
+</head>
+
+<body>
+
+    <div class="player-container">
+        <video id="video" controls>
+            <source src="u.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <div class="controls">
+            <button id="playPause">▶</button>
+            <input type="range" id="progress" value="0">
+            <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+            <button id="fullscreen">⛶</button>
+        </div>
+    </div>
+
+    <div class="letter-paper">
+        <div class="letter-content">
+            <h1 class="title"> ❤️</h1>
+            <div class="message">
+                <p>
+                    I dedicate this for u babi because it makes me feels warm, calm, and quietly beautiful… the same way you make me feel.
+
+                    I know I’m still just a soon to be, but I really like the thought of one day watching sunsets with you, just being beside you, sharing peaceful moments together. You don’t even realize how special you are, but you have this way of making everything feel softer and happier just by talking to you.
+
+                    I’m really glad you were born… and I’m even more glad I get to know you. Happy Birthday again Babi. 🤍
+                </p>
+            </div>
+            <p class="signature">- Kai</p>
+        </div>
+    </div>
+
+    <div class="return-button">
+        <button onclick="goDashboard()">Return</button>
+    </div>
+
+    <script src="song.js"></script>
+</body>
+</html>

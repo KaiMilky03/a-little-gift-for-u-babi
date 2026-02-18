@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ur Cake Babi</title>
+<link rel="stylesheet" href="cake.css">
+</head>
+<body>
+
+<div class="cake">
+    <div class="top"></div>
+
+    <div class="candles">
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+       
+    </div>
+</div>
+
+
+<button onclick="startMic()">🎤</button>
+<p>click here to blow the candle but make a wish first babiii 💖</p>
+
+<!-- Birthday Music -->
+ <audio id="birthdaySong" autoplay loop>
+    <source src="bday song.mp4" type="audio/mp3">
+</audio>
+
+<div id="birthdayText">🎉 Happy Birthday Babi! 🎉</div>
+<canvas id="confettiCanvas"></canvas>
+<div class="letter-paper">
+    <div class="letter-content">
+
+        <h1 class="title">A Special Message </h1>
+
+        <div class="message">
+            <p>
+                “Nine candles glowing.… but none of them shine as bright as you. 
+                Maybe I should make a wish, or maybe I already got it when I met you.”
+            </p>
+        </div>
+
+        <p class="signature">I hope to meet you soon 💖</p>
+
+    </div>
+
+    <button onclick="goDashboard()">Return</button>
+</div>
+<script src="cake.js"></script>
+</body>
+</html>

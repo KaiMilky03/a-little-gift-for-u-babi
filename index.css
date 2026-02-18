@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+    font-family: "Arial Rounded MT Bold", Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.screen {
+    width: 800px;
+    height: 450px;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+    max-height: 200px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 30px;
+}
+
+.btn-group {
+    display: flex;
+    gap: 20px;
+}
+
+button {
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.btn-yes {
+    background: #ff6fb1;
+    color: white;
+}
+
+.btn-no {
+    background: #26c6da;
+    color: white;
+}
+
+.btn-return {
+    background: #ff6fb1;
+    color: white;
+}
+
+/* THIRD PAGE */
+.third-container {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.keypad-box {
+    background: linear-gradient(135deg, #cfcfcf, #eeeeee);
+    padding: 25px;
+    border-radius: 20px;
+    width: 300px;
+}
+
+.display {
+    background: white;
+    border-radius: 20px;
+    height: 40px;
+    margin-bottom: 15px;
+    padding: 8px;
+    font-size: 18px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.keypad button {
+    background: linear-gradient(135deg, #ffd1e8, #fff2b2);
+    border-radius: 50%;
+    padding: 15px;
+    font-size: 18px;
+    justify-content: center;
+}
+.zero {
+    grid-column: 2;
+}
+
+.dashboard {
+    font-size: 32px;
+    color: #ff6fb1;
+    font-weight: bold;
+}
+.display {
+    transition: color 0.3s;
+}
+.display.Wrong🥺Try again babi {
+    color: red;
+}
